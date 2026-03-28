@@ -3,7 +3,7 @@
 # Infinity Mirror
 It's a mod as HS2 / AI-Shoujo Studio Item.
 
-The dynamic effect was demonstrated in this video: 
+The dynamic effect was demonstrated in this video: https://youtu.be/VbOchjfCmnI
 
 ## How to Use
 Download the **.zipmod** file for the latest version on the [Release](https://github.com/Blatke/Infinity-Mirror/releases) Page, then drag and drop it into your **/mods/** folder to finish installation, or use KKManager to install this mod.
